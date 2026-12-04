@@ -1,7 +1,7 @@
 {
-  "run_id": "20261203",
+  "run_id": "20261204",
   "week_start": "2026-11-28",
-  "week_end": "2026-12-03",
-  "section1": "- USG·BIS, 2026년 11월 19일 발효된 IFR을 통해 해외 데이터센터의 대중국 AI 반도체 원격 접속(Remote Access) 규제 강화 및 전 세계 공급망 실사 의무화\n  - 상무부(DOC), Country Group D:5 및 마카오 기업들이 해외 Neocloud와 GPUaaS를 통해 미국산 첨단 Super Intelligence 칩 연산 능력을 우회 활용하는 것을 차단하기 위해 수출 통제 확대\n  - NVIDIA 등 주요 칩 공급사와 글로벌 데이터센터 운영자는 고객사 소유 구조 확인 및 Fleet Intelligence 기반 실사 시스템을 의무적으로 이행하도록 규정 고시\n- US Congress·Fed, 2026년 12월 연준 추가 금리 인상 전망 속 AI 데이터센터 인프라 전력 비용 전액 부담 법안 추진으로 재정·통화 긴축 압력 심화\n  - 연방의회, 대규모 AI 데이터센터와 암호화폐 채굴장이 전력망 및 송배전 인프라 비용을 전액 부담하도록 의무화하는 Bipartisan American Affordability and Jobs Act 처리 추진\n  - 10월 근원 PCE물가 상승률이 3.3%로 가속화됨에 따라, 연준(Fed)의 12월 25bp 추가 금리 인상 확률이 90%를 상회하며 글로벌 금융 여건 긴축 유발",
-  "section2": "- SpaceX, 경쟁사 대비 33% 낮은 비용으로 AI 데이터센터 구축 및 프리미엄 임대료 확보 가속화\n  - Deutsche Bank 분석 결과, SpaceX는 자체 우주 및 인프라 구축 역량을 활용해 AI Data Center 건설 비용을 라이벌 대비 3분의 1 수준으로 절감\n  - 비용 우위를 바탕으로 고수익 임대 사업 모델을 강화하며 AI 하드웨어 및 인프라 시장 내 영향력 급부상\n- Marvell Technology, 데이터센터 광학 장비 강화 목적 Lumentum 인수합병 추진 공식화\n  - Marvell, 2026년 11월 초 합의된 115억 달러 규모의 All-Share 거래를 통해 Datacenter Optics Maker Lumentum 인수 절차 본격화\n  - 급증하는 AI 데이터센터 내부 통신 및 초고속 네트워크 수요에 대응하기 위한 밸류체인 통합 전략 촉진"
+  "week_end": "2026-12-04",
+  "section1": "- US경제 2026년 11월 비농업 고용 6천명 감소 및 실업률 4% 기록, Fed 12월 금리 인하 기대감 약화 속 국채 금리 하락\n  - 노동부 11월 고용 보고서 발표, 예상치 9만명 증가 하회 및 이민 제한·은퇴 증가로 고용 시장 둔화 속 연준 금리 결정 주목\n- 美정부 Bipartisan American Affordability and Jobs Act 제정, 데이터센터 전력망 비용 부담 의무화 및 인프라 허가 절차 간소화\n  - 트럼프 대통령 2026년 12월 3일 서명 발효, FERC 규제를 통해 데이터센터 개발자가 전력 인프라 비용을 직접 부담하도록 강제화",
+  "section2": "- SpaceX·Apollo, 320억 달러 규모 AI GPU 채권 발행 및 Starbase 4.3GW 인프라 투자 추진\n  - Apollo 주도 SPV 구조의 32억 달러 Class A3 노트 발행으로 NVIDIA GPU 확보 및 테라바이트급 연산 자산 확충\n  - 텍사스 Starbase 허브 내 Bloom Energy 연료전지 4.3GW 연계 240억 달러 규모 슈퍼컴퓨팅 인프라 조성 공식화\n- OpenAI·Apple, 법적 공방 격화 속 인재 유출 및 프런티어 AI 모델 경쟁 심화\n  - OpenAI의 GPT-6 Astra 공개 직후 Apple과의 지식재산권 침해 및 불공정 경쟁 소송 맞고소 공방 가속화\n  - Anthropic의 Q3 매출 170억 달러 돌파 및 주가 9% 급등과 맞물려 빅테크 간 프런티어 생태계 재편 촉진"
 }
