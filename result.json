@@ -1,7 +1,7 @@
 {
-  "run_id": "20261220",
+  "run_id": "20261221",
   "week_start": "2026-12-19",
-  "week_end": "2026-12-20",
-  "section1": "- US Senate, 2026년 12월 20일 AI 반도체 수출 통제 강화 및 우회 방지 목적 Export Controls Modernization Act 만장일치 가결\n  - AI Overwatch Act 및 Chip Security Act 포함 패키지 법안, Blackwell 등 고성능 AI 칩의 중국 등 우려국 유출 차단을 위한 상무부 라이선스 의무화 및 위치 추적 장치 탑재 명문화\n  - Nvidia 칩 밀반출 및 우회 접속 논란에 대응하여 연방 의회의 초당적 규제 입법 속도가 가속화되었으며, 12월 21일 하원 표결을 앞두고 글로벌 테크 공급망 불확실성 증대\n- Federal Reserve, 2026년 12월 거시 경제 진단에서 AI 인프라 투자 붐이 유발하는 전력·자원 수요 및 인플레이션 압력에 우려 표명\n  - 뉴욕 연은 총재 John Williams 등 연은 인사들, 막대한 AI 데이터센터 및 반도체 인프라 투자로 인한 경제 과열이 지속될 경우 추가적인 기준금리 인상 압박으로 작용할 수 있음을 경고\n  - 12월 FOMC의 25bp 금리 인상(4.00%~4.25%) 기조와 맞물려, AI 밸류체인 전반의 자본조달 비용 상승 및 빅테크 밸류에이션 변동성 확대",
-  "section2": "- OpenAI·Google DeepMind, 2026년 12월 말 고도화된 실시간 멀티모달 및 저비용 에이전트 서비스 전격 공개\n  - OpenAI, iOS 및 Android 전용 실시간 음성·영상·화면 공유 지원하는 30B급 'GPT-Live-1.2' 기본 탑재 모델 출시\n  - Google DeepMind, 연산 속도 40% 이상 향상 및 라이브 코딩 비용을 20~30% 절감하는 'Gemini Helium' AI 앱 및 API 배포\n- Nscale·Nvidia, 2026년 12월 19일 기준 자금 조달 난항 및 칩 생태계 긴축 기조로 300억 달러 규모 West Virginia AI 데이터 센터 프로젝트 일시 중단\n  - Anthropic 연산 지원 목적의 2,250에이커 규모 Monarch Compute Campus 개발 건, Nvidia의 금융 지원 축소 및 시장 금리 상승 여파로 2027년 1분기 이후로 연기"
+  "week_end": "2026-12-21",
+  "section1": "- US Congress·Nvidia, AI 반도체 대중국 수출 통제 강화 위한 Export Controls Modernization Act 초당적 통과 331-0 압도적 가결\n  - 상하원 만장일치 처리된 동 법안은 NVIDIA 최첨단 AI 칩의 중국 우회 유출 방지를 위한 Chip Security Act 및 위치 추적·원격 액세스 규제 강화 조치를 법제화\n- FERC·PJM, AI Data Center 전력망 비용 전가 방지 위한 50MW 초과 자가발전 네팅 제한 명령 유지 및 규제 정비\n  - 연방에너지규제위원회(FERC), 2026년 12월 17일 발표를 통해 대규모 부하 고객의 송전 비용 산정 시 무제한 자가발전 상계를 50MW로 제한하고 PJM 계통 신뢰도 확보 의무화",
+  "section2": "- SpaceX, Starlink V3 위성 24기 탑재 Starship Flight 16 발사 임박 및 오비탈 로켓 전면 회수 재도전\n  - SpaceX, 2026년 12월 21일 텍사스 Starbase에서 슈퍼 헤비 부스터와 쉽(Ship)의 타워 암 동시 포획(Double Catch)을 목표로 16번째 테스트 플라이트 단행\n  - 이번 비행을 통해 차세대 Starlink V3 위성 배치 및 궤도 로켓 완전 재사용 기술 검증 가속화\n- Longsys, 엣지 AI 디바이스용 최초 LPDIMM 메모리 모듈 2026년 12월 21일 전격 출시\n  - Longsys, SODIMM 호환 폼팩터 기반 LPDDR5/5X 플러거블 메모리 모듈인 LPDIMM을 공개하며 차세대 랩톱 및 Mini PC 전력 효율 극대화 추진\n  - 단일 DRAM 칩 구성으로 고성능 AI 인프라 및 에지 컴퓨팅 수요 대응 강화"
 }
