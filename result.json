@@ -1,7 +1,7 @@
 {
-  "run_id": "20261227",
+  "run_id": "20261229",
   "week_start": "2026-12-26",
-  "week_end": "2026-12-27",
-  "section1": "- USG·China, 2026년 12월 말 AI 반도체 수출 통제 및 고율 관세 유예 조치를 2027년 7월 10일까지 6개월 연장 합의\n  - Washington과 Beijing 간의 무역 휴전 연장으로 반도체 공급망 불확실성 완화 및 S&P 500 등 주요 지수 반등 견인\n- Fed, 12월 FOMC 회의 후 물가 압박 대응 위해 기준금리를 4.00%~4.25%로 25bp 인상 발표 및 2027년 추가 긴축 시사\n  - AI 인프라 투자 붐에 따른 데이터센터 전력·건설 수요 급증과 인플레이션 고착화 우려로 10년물 국채금리 5.03% 기록",
-  "section2": "- Broadcom·Alphabet, Custom AI 가속기 및 TPU 협력 강화로 2027년 고객 다변화 가속\n  - Broadcom CEO Hock Tan, Custom AI Accelerator 공급 고객사가 2024년 1개에서 2026년 3개로 확대되었으며 2027년 4개사로 증가할 것이라 발표\n  - Alphabet 등 주요 LLM 개발사들의 연산 효율성 극대화를 위한 자체 칩(TPU) 설계 및 전용 실리콘 수요가 급증하며 밸류체인 다변화 주도\n- SpaceX, Grok 소프트웨어를 Python에서 C/C++ 기반으로 전면 재작성 및 Falcon 9 활용 27개 Starlink 위성 성공적 궤도 투입\n  - Elon Musk, 하드웨어 제어 성능 극대화 및 AI 에이전트 연산 효율 향상을 위해 SpaceX·Tesla 고성능 소프트웨어를 C/C++ 스택으로 전환 공표\n  - Vandenberg Space Force Base SLC-4E 발사장에서 Falcon 9을 이용해 27개 Starlink 위성을 성공적으로 궤도에 안착시키며 인프라 확장 지속"
+  "week_end": "2026-12-29",
+  "section1": "- US 의회·Trump 행정부, Export Controls Modernization Act of 2026 통과 및 서명 방침 확정으로 대중국 AI 반도체 수출 통제 법제화 완료\n  - 119기 US 의회가 상하원 만장일치 및 331대 0 압도적 표결로 처리한 동 법안은 첨단 AI Chip 수출 제한과 함께 위반 시 민사 벌금을 1.2M USD로 상향하고 공소시효를 10년으로 연장\n- 연준(Fed), 11월 Core PCE 물가 상승률 3.4% 기록에 따른 인플레이션 압정 속 2027년 고금리 장기화 기조 시사\n  - 12월 FOMC 이후반복되는 물가 상방 압력으로 인해 시장에서는 2027년 1월 연속 금리 인상 가능성을 주시하며 10년물 국채 금리 및 통화 긴축 경계감 지속",
+  "section2": "- SpaceX·Broadcom, AI Data Center 인프라 고도화 위해 Custom AI 반도체 자체 설계 협력 가속화\n  - Reuters 보도 기준, SpaceX는 Nvidia 의존도를 낮추고 지구상 데이터센터 효율 극대화를 위해 Broadcom과 커스텀 칩 개발 추진 중\n  - 해당 칩은 TSMC 팹을 활용하여 2028년 중반~2029년 양산 목표이나, 단기적으로는 2027년 Nvidia 하드웨어 대규모 지출 기조 유지\n- OpenAI·Anthropic, 프런티어 AI 모델 고속 출시 속 제품 안전성 기준 완화 관련 법적 공방 직면\n  - 소속 연구원들의 법원 스위스 증언을 통해 신규 모델 론칭 과정에서 안전성 표준이 의도적으로 낮춰졌다는 내부 고발 제기\n  - 독립 평가 기관 Metr의 Anthropic 심층 밀착 감사 결과 발표와 맞물려 AI 에이전트 자율성에 대한 거버넌스 리스크 증대"
 }
